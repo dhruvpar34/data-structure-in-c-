@@ -4,8 +4,8 @@
 int f, r = -1;
 int ar[10];
 
-void insert();
-void delete();
+void enqueue();
+void dequeue();
 void display();
 
 int main()
@@ -15,8 +15,8 @@ int main()
     do
     {
         printf("choice from the menu");
-        printf("1.insert");
-        printf("2.delete");
+        printf("1.enqueue");
+        printf("2.dequeue");
         printf("3.display");
         printf("4.Exit");
 
@@ -43,7 +43,7 @@ int main()
     return 0;
 }
 
-void insert()
+void enqueue()
 {
     int num;
 
@@ -65,7 +65,7 @@ void insert()
     }
 }
 
-void delete()
+void dequeue()
 {
 
     if (f == -1)
